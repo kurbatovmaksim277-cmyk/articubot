@@ -24,6 +24,10 @@
         <child link="chassis"/>
         <origin xyz="-0.1 0 0"/>
     </joint>
+    
+    <gazebo reference="chassis">
+        <material>Gazebo/white</material>
+    </gazebo>
 
     <link name="chassis">
         <visual>
